@@ -12,7 +12,7 @@ Beim ersten Update fragt Android noch einmal, diesmal für das Spiel selbst. Lä
 
 ## Windows
 
-1. **[IslandSurvivors_PC.zip herunterladen](https://github.com/Praeti/IslandSurvivorTest/releases/latest/download/IslandSurvivors_PC.zip)**
+1. **[IslandSurvivors_PC.zip herunterladen](https://github.com/Praeti/IslandSurvivorTest/releases/download/v0.1.22/IslandSurvivors_PC.zip)**
 2. Die ZIP-Datei entpacken, zum Beispiel auf den Desktop (nicht nach „Programme“).
 3. **Island Survivors.exe** starten. Warnt Windows, auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken.
 4. Den Zugangscode eingeben.
